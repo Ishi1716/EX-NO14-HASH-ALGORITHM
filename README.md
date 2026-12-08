@@ -27,9 +27,28 @@ To implement HASH ALGORITHM
 
 
 ## Program:
+```
+#include <stdio.h> 
+#include <string.h>
+int main() 
+{
+char msg[100];
+unsigned int hash = 0;
+printf("Enter a message: ");
+scanf("%99s", msg);
+for (int i = 0; msg[i] != '\0'; i++) {
+ hash = hash * 31 + msg[i];
+}
+printf("Hash value: %u\n", hash);
+return 0;
+}
+```
 
 
 ## Output:
+<img width="502" height="282" alt="Screenshot 2026-12-08 214846" src="https://github.com/user-attachments/assets/b0dc90fb-9756-4445-aaf4-1c824f4bbacf" />
+
+
 
 ## Result:
 The program is executed successfully.
